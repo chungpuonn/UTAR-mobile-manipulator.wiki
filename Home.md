@@ -1,3 +1,3 @@
 Welcome to the UTAR-mobile-manipulator wiki!
 
-![UTAR Mobile Manipulator](https://drive.google.com/file/d/1zhaJES_6yJPPOI57KrnMON_xgGprFb97/view?usp=sharing)
+![UTAR Mobile Manipulator](https://github.com/chungpuonn/UTAR-mobile-manipulator/blob/master/wiki_images/utar_mobile_manipulator.png)
